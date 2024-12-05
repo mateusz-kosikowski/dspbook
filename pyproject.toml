@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "dspbook"
+version = "0.2.0"
+description = "Companion program for the book 'Cyfrowe przetwarzanie dźwięku' / 'Digital Audio Processing'"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+]
+
+[project.urls]
+Repository = "https://github.com/mateusz-kosikowski/dspbook"
+
+[project.optional-dependencies]
+realtime = ["sounddevice>=0.4.6"]
+# Lessons (notebooks/): JupyterLab, widgets, and the tools that build and test them.
+notebooks = ["jupyterlab>=4", "ipywidgets>=8", "jupytext>=1.16", "nbclient>=0.10", "nbformat>=5.9"]
+# Desktop app (dspbook app).
+app = ["PySide6>=6.6", "pyqtgraph>=0.13", "sounddevice>=0.4.6"]
+# Playing the app's instruments from a MIDI keyboard (optional).
+midi = ["python-rtmidi>=1.5"]
+dev = ["pytest>=8", "pytest-qt>=4.4"]
+
+[project.scripts]
+dspbook = "dspbook.cli:main"
+dspbook-app = "dspbook.app:main"
+
+# External packages register their plugins in this group, e.g.:
+# [project.entry-points."dspbook.plugins"]
+# my-effect = "my_package.effects:MyEffect"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dspbook"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: executes the lesson notebooks (deselect with -m 'not slow')"]
