@@ -18,8 +18,6 @@ below each exercise. The Polish notebooks are one folder up, in
 | `09-fir.ipynb` | 9. FIR filters | [open](https://colab.research.google.com/github/mateusz-kosikowski/dspbook/blob/main/notebooks/en/09-fir.ipynb) |
 | `10-iir.ipynb` | 10. IIR filters, equalizers, and modulated filters | [open](https://colab.research.google.com/github/mateusz-kosikowski/dspbook/blob/main/notebooks/en/10-iir.ipynb) |
 | `11-czas-rzeczywisty.ipynb` | 11. Real-time processing | [open](https://colab.research.google.com/github/mateusz-kosikowski/dspbook/blob/main/notebooks/en/11-czas-rzeczywisty.ipynb) |
-<!-- Rows 12–21: added with the English notebooks for chapters 12–21. Same
-     file names as in notebooks/README.md; chapter titles as in the English book. -->
 | `12-filtry-adaptacyjne.ipynb` | 12. Adaptive filters | [open](https://colab.research.google.com/github/mateusz-kosikowski/dspbook/blob/main/notebooks/en/12-filtry-adaptacyjne.ipynb) |
 | `13-opoznienie.ipynb` | 13. Delay-based effects | [open](https://colab.research.google.com/github/mateusz-kosikowski/dspbook/blob/main/notebooks/en/13-opoznienie.ipynb) |
 | `14-poglos.ipynb` | 14. Reverb | [open](https://colab.research.google.com/github/mateusz-kosikowski/dspbook/blob/main/notebooks/en/14-poglos.ipynb) |
@@ -30,7 +28,6 @@ below each exercise. The Polish notebooks are one folder up, in
 | `19-synteza.ipynb` | 19. Sound synthesis | [open](https://colab.research.google.com/github/mateusz-kosikowski/dspbook/blob/main/notebooks/en/19-synteza.ipynb) |
 | `20-analiza.ipynb` | 20. Analysis of music and speech signals | [open](https://colab.research.google.com/github/mateusz-kosikowski/dspbook/blob/main/notebooks/en/20-analiza.ipynb) |
 | `21-kompresja.ipynb` | 21. Audio compression | [open](https://colab.research.google.com/github/mateusz-kosikowski/dspbook/blob/main/notebooks/en/21-kompresja.ipynb) |
-<!-- End of rows 12–21. -->
 
 ## Getting started
 

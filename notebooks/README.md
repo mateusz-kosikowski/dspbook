@@ -4,6 +4,9 @@ Jeden notatnik Jupytera na rozdział książki. Każdy ma krótkie przypomnienie
 eksperymenty z suwakami i odsłuchem oraz zadania, które sprawdza komórka
 pod zadaniem.
 
+Wersja angielska (*Digital Audio Processing*) jest w [en/](en/README.md);
+nazwy plików są takie same.
+
 | Notatnik | Rozdział | Colab |
 |---|---|---|
 | `01-dzwiek.ipynb` | 1. Dźwięk i jego cyfrowa reprezentacja | [otwórz](https://colab.research.google.com/github/mateusz-kosikowski/dspbook/blob/main/notebooks/01-dzwiek.ipynb) |

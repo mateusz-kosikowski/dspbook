@@ -6,6 +6,10 @@ Publishing): a Python package with every algorithm from the book, a plugin
 system, a desktop app, the lessons (Jupyter notebooks, one per chapter), and a
 CLI for generating, processing and analysing sound.
 
+The code is the same in both editions of the book. The listings in the
+English book have the comments you see here; the Polish book prints them
+with Polish comments.
+
 ## Getting started
 
 You need Python 3.11 or newer. Everything below is run in the repository
@@ -33,31 +37,34 @@ Then install the part you want. The extras can be combined, e.g.
 
 ```sh
 uv pip install -e ".[notebooks]"
-jupyter lab notebooks/
+jupyter lab notebooks/en/            # English; the Polish lessons: notebooks/
 ```
 
 There is one notebook per chapter (`01-dzwiek.ipynb` … `21-kompresja.ipynb`),
-in Polish like the book. Each has a short recap, experiments with sliders and
-playback, and exercises: fill in the lines marked **TODO**, and the
-`check.taskN(...)` cell under the exercise prints „✓ Zadanie N” or says
-what is wrong (without giving the answer away). Worked solutions are in
-`notebooks/rozwiazania/`. See [notebooks/README.md](notebooks/README.md) for
-the list of lessons and how they are built.
+in English in `notebooks/en/` and in Polish in `notebooks/`, with the same
+file names. Each has a short recap, experiments with sliders and playback,
+and exercises: fill in the lines marked **TODO**, and the `check.taskN(...)`
+cell under the exercise prints "✓ Task N" (Polish: „✓ Zadanie N”) or says
+what is wrong, without giving the answer away. Worked solutions are in
+`notebooks/en/solutions/` and `notebooks/rozwiazania/`. The lists of lessons
+and how they are built: [notebooks/en/README.md](notebooks/en/README.md)
+(English), [notebooks/README.md](notebooks/README.md) (Polish).
 
 ### Lessons in Google Colab
 
 Colab needs nothing installed on your computer. Open a lesson with its
-„Open in Colab” link in [notebooks/README.md](notebooks/README.md) (or in
-Colab: *File → Open notebook → GitHub*, `mateusz-kosikowski/dspbook`, a file
-from `notebooks/`). The first cell of every lesson installs the `dspbook`
+"open" link in [notebooks/en/README.md](notebooks/en/README.md) (Polish:
+„otwórz” in [notebooks/README.md](notebooks/README.md)), or in Colab:
+*File → Open notebook → GitHub*, `mateusz-kosikowski/dspbook`, a file from
+`notebooks/en/` or `notebooks/`. The first cell of every lesson installs the `dspbook`
 package when it runs in Colab:
 
 ```python
 !pip install -q "dspbook @ git+https://github.com/mateusz-kosikowski/dspbook"   # what that cell does
 ```
 
-The repository is https://github.com/mateusz-kosikowski/dspbook. Sliders and playback work in Colab; plots are redrawn as images
-rather than being interactive. Files you save in Colab disappear when the
+Sliders and playback work in Colab; plots are redrawn as images rather
+than being interactive. Files you save in Colab disappear when the
 session ends: download them from the file panel on the left to keep them.
 
 ### The desktop app
@@ -125,7 +132,8 @@ src/dspbook/core/     Signal, plugin interfaces, registry, WAV I/O, chains, live
 src/dspbook/interactive/  shared by the notebooks and the app: controls, sessions
 src/dspbook/notebook/ helpers and exercise checks for the lessons
 src/dspbook/app/      the desktop app (PySide6)
-notebooks/            lessons in Polish, one per chapter (sources in notebooks/src/)
+notebooks/en/         lessons in English, one per chapter (sources in notebooks/en/src/)
+notebooks/            lessons in Polish (sources in notebooks/src/)
 src/dspbook/plugins/  52 plugins wrapping the algorithms
 src/dspbook/cli.py    the `dspbook` command
 tests/                algorithms checked against numpy/scipy; plugin contract
