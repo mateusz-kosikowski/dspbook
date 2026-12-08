@@ -2,6 +2,7 @@
 
 import sys
 import threading
+import time
 import types
 import warnings
 
@@ -231,10 +232,14 @@ def test_set_param_from_another_thread_is_safe(name):
     stop = threading.Event()
 
     def gui():
+        # Far faster than any real GUI (thousands of changes per second), but
+        # not a busy loop: millions of changes a second outpace drain() on a
+        # slow CI machine, and the audio thread then never finishes a block.
         k = 0
         while not stop.is_set():
             p.set_param(pname, v1 if k % 2 else v2)
             k += 1
+            time.sleep(1e-4)
 
     t = threading.Thread(target=gui)
     t.start()
