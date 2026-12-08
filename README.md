@@ -17,7 +17,7 @@ folder; [uv](https://docs.astral.sh/uv/) is used here, but plain
 `python -m venv .venv` and `pip install -e ...` work the same.
 
 ```sh
-uv venv --python 3.12 .venv
+uv venv --python 3.15 .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
 ```
 
