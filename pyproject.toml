@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "dspbook"
-version = "0.2.0"
+version = "1.0.0"
 description = "Companion program for the book 'Cyfrowe przetwarzanie dźwięku' / 'Digital Audio Processing'"
 readme = "README.md"
 requires-python = ">=3.11"

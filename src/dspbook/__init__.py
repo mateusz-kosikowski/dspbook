@@ -5,4 +5,4 @@ from .core import (
     UnknownPluginError, available, create, get, load_plugin_file, read_wav, register, write_wav,
 )
 
-__version__ = "0.2.0"
+__version__ = "1.0.0"
